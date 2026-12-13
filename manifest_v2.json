@@ -1,0 +1,52 @@
+{
+  "item": {
+    "id": "com.18sxb.nisekoi",
+    "restype": "quick_app",
+    "name": "爱上了你的冒牌货",
+    "description": "# 爱上了你的冒牌货 · 移植版 #\n\n> 「我会一直记得你。\n> 就算明天，你不再记得我。」\n\n🖥️ 横屏移植，添加大量功能\n\n⌚ 适配小米手环 Pro 系列（含 8 Pro）\n\n💰 完全免费，保护你的钱包安全\n\n🎭 完整移植，共 5 个结局\n\n---\n\n**游戏介绍**\n\n一年前，**刹那**从他眼前消失。没有解释，没有道别。\n那天之后，他在一家熟悉的咖啡店里，见到了一个和她一模一样的女人。\n同样的脸，同样的声音。\n她却抬起头，很客气地问：\n「请问您是哪位？」\n她说，他们今天是第一次见面。\n\n---\n\n注：\n共 5 个：BAD END1／2／3、NORMAL END、TRUE END。\n全流程约 1 小时。",
+    "preview": [
+      "media/home.png",
+      "media/collect.png",
+      "media/settings.png",
+      "media/1797149744009.png"
+    ],
+    "icon": "media/logo.png",
+    "cover": "media/1797148413916.webp",
+    "author": [
+      {
+        "name": "p_18sxb",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "交流群",
+      "url": "https://qm.qq.com/q/FBS1aQHMOY",
+      "icon": "chat"
+    },
+    {
+      "title": "游戏官网",
+      "url": "https://novelgame.jp/games/show/6233",
+      "icon": "globe"
+    },
+    {
+      "title": "github",
+      "url": "https://github.com/18shixianbei/nisekoi-miband",
+      "icon": "github-logo"
+    }
+  ],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.1.1",
+      "file_name": "downloads/com.18sxb.nisekoi.release.1.1.1.rpk",
+      "versionCode": 3
+    },
+    "xmb10p": {
+      "version": "1.1.1",
+      "file_name": "downloads/com.18sxb.nisekoi.release.1.1.1.rpk",
+      "versionCode": 3
+    }
+  },
+  "ext": {}
+}
